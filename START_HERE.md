@@ -23,7 +23,7 @@
 
 ## Шаг 2. Добавьте пятерых ботов
 
-Начните с Chief of Staff: дальше он ведёт установку.
+Начните с Chief of Staff: дальше он ведёт установку. Первый добавленный бот становится главным ботом аккаунта, его закрепляют сверху. Удалить главного бота можно только через замену другим: правый клик, Replace with different Bot.
 
 1. Откройте ссылку бота: [Chief of Staff](https://x.ai/bot/CrMo01ke781OIEp4gpvAu), [Work Assistant](https://x.ai/bot/SS7q6SjAyqTBzDCTzc-lB), [Personal Assistant](https://x.ai/bot/ESJPHI1xdPu3sYMOJuinF), [Travel Concierge](https://x.ai/bot/alhrqwLZlWKoDvmO0LeGS), [Sysadmin](https://x.ai/bot/y5qL1lSDkXE7aQp3wGfqA).
 2. На странице нажмите **«Add to Grok Bot»**. Откроется ваше приложение с описанием бота.
