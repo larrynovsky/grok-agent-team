@@ -624,3 +624,30 @@ class Draft(Base):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class InstallProbeTest(unittest.TestCase):
+    """Проба из INSTALL_FOR_BOT.md, шаг 4, ровно как написана. Краснеет, если инструкция и сторож разошлись
+    (так было в v1.0-rc1: даты пробы раньше PROGRESS_FROM, сторож молчал)."""
+
+    INSTALL = os.path.join(os.path.dirname(__file__), "..", "..", "..", "INSTALL_FOR_BOT.md")
+
+    def test_probe_as_written_catches_no_next(self):
+        import re, shlex
+        if not os.path.exists(self.INSTALL):
+            self.skipTest("INSTALL_FOR_BOT.md рядом нет: тест живёт только в пакете")
+        s = open(self.INSTALL, encoding="utf-8").read()
+        step = s[s.index("## Шаг 4."):s.index("## Шаг 5.")]
+        names = re.findall(r"`(tasks-\d{4}-\d{2}-\d{2}\.md)`", step)
+        blk = re.search(r"```\n(.*?)\s*```", step, re.S).group(1)
+        blk = "\n".join(l[3:] if l.startswith("   ") else l for l in blk.splitlines()) + "\n"
+        upd = re.search(r"«Обновлено» стоит `(\d{4}-\d{2}-\d{2})`", step).group(1)
+        with tempfile.TemporaryDirectory() as d:
+            first = os.path.join(d, names[0])
+            open(first, "w", encoding="utf-8").write(blk)
+            old_upd = re.findall(r"\| (\d{4}-\d{2}-\d{2}) \|\n", blk)[-1]
+            open(os.path.join(d, names[1]), "w", encoding="utf-8").write(blk.replace("| %s |\n" % old_upd, "| %s |\n" % upd))
+            cmd = re.search(r"Запусти: `python3 \S+ (.+?)`", step).group(1)
+            argv = shlex.split(cmd.replace("<ДОМ>/.team-package/probe/", d + "/"))
+            code, out = run(argv + ["--registry-dir", d])
+        self.assertTrue(any(l.lstrip(" -").startswith("НЕТ NEXT: BERR-T001") for l in out.splitlines()), out)
