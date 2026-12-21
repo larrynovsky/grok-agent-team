@@ -47,7 +47,7 @@
 Скиллы: travel-concierge, handoff-log-and-proof.
 ```
 
-## DevOps · сторож команды
+## Sysadmin · сторож команды
 
 ```
 Сторож команды: каждый день проверяет реестры задач кодом (staff/registry/registry_check.py), следит, что рутины агентов живы, держит бэкап staff/ (§15 контур 1).
@@ -64,7 +64,7 @@
 
 | Коннектор | Кому нужен |
 |---|---|
-| Gmail | Work Assistant, Personal Assistant, Travel Concierge, Chief of Staff (картина), DevOps (письма сторожа) |
+| Gmail | Work Assistant, Personal Assistant, Travel Concierge, Chief of Staff (картина), Sysadmin (письма сторожа) |
 | Google Calendar | Work Assistant, Travel Concierge, Personal Assistant, Chief of Staff |
 | Google Drive, Docs, Sheets | всем, по желанию: документы и таблицы |
 

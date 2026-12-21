@@ -62,7 +62,7 @@ class Base(unittest.TestCase):
 
 class Prefixes(Base):
     def test_generic_prefixes_clean(self):
-        for pfx in ("WORK", "META", "STAF", "PERS", "DEVS"):
+        for pfx in ("WORK", "META", "STAF", "PERS", "SYSA"):
             t = snap(pfx, [row(pfx, 1), row(pfx, 2, "закрыта")])
             self.assertEqual(self.chk(t, t), [], pfx)
 
@@ -256,14 +256,14 @@ class Freeze(Base):
     def test_freeze_all(self):
         reg = self.tmp
         self.write("work-assistant", "tasks-2026-11-27.md", snap("WORK", [row("WORK", 1)]))
-        self.write("devops", "tasks-2026-11-27.md", snap("DEVS", [row("DEVS", 1)]))
-        self.write("devops", "tasks-2026-11-29.md", snap("DEVS", [row("DEVS", 1)]))
-        self.write("devops", "tasks.md", "живой реестр")
+        self.write("sysadmin", "tasks-2026-11-27.md", snap("SYSA", [row("SYSA", 1)]))
+        self.write("sysadmin", "tasks-2026-11-29.md", snap("SYSA", [row("SYSA", 1)]))
+        self.write("sysadmin", "tasks.md", "живой реестр")
         code, out = run(["--freeze-all", "--today", "2026-11-27", "--registry-dir", reg])
         self.assertEqual(code, 0)
         lines = [json.loads(x) for x in slurp(os.path.join(reg, "manifest.jsonl")).splitlines()]
         self.assertEqual(sorted((l["agent"], l["file"]) for l in lines),
-                         [("devops", "tasks-2026-11-27.md"), ("work-assistant", "tasks-2026-11-27.md")])
+                         [("sysadmin", "tasks-2026-11-27.md"), ("work-assistant", "tasks-2026-11-27.md")])
         run(["--freeze-all", "--today", "2026-11-27", "--registry-dir", reg])
         self.assertEqual(len(slurp(os.path.join(reg, "manifest.jsonl")).splitlines()), 2)
 
@@ -478,7 +478,7 @@ class RedWithoutMark(Base):
         self.assertIn("STAF-T001", u[0])
         self.assertIn("НЕТ NEXT", u[0])
         self.assertIn("ПРОСРОЧЕНА >3 ДНЕЙ", u[0])
-        self.assertIn("DevOps", u[0])  # собственная строка Chief of Staff — проверяет DevOps и пишет владельцу
+        self.assertIn("Sysadmin", u[0])  # собственная строка Chief of Staff — проверяет Sysadmin и пишет владельцу
 
     def test_owner_and_berrimor_for_other_agents(self):
         u = self.urgent(FIGA_OLD, FIGA_OLD, "", )

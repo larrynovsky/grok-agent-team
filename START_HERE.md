@@ -25,7 +25,7 @@
 
 Начните с Chief of Staff: дальше он ведёт установку.
 
-1. Откройте ссылку бота: [Chief of Staff](https://x.ai/bot/CrMo01ke781OIEp4gpvAu), [Work Assistant](https://x.ai/bot/SS7q6SjAyqTBzDCTzc-lB), [Personal Assistant](https://x.ai/bot/ESJPHI1xdPu3sYMOJuinF), [Travel Concierge](https://x.ai/bot/alhrqwLZlWKoDvmO0LeGS), [DevOps](https://x.ai/bot/y5qL1lSDkXE7aQp3wGfqA).
+1. Откройте ссылку бота: [Chief of Staff](https://x.ai/bot/CrMo01ke781OIEp4gpvAu), [Work Assistant](https://x.ai/bot/SS7q6SjAyqTBzDCTzc-lB), [Personal Assistant](https://x.ai/bot/ESJPHI1xdPu3sYMOJuinF), [Travel Concierge](https://x.ai/bot/alhrqwLZlWKoDvmO0LeGS), [Sysadmin](https://x.ai/bot/y5qL1lSDkXE7aQp3wGfqA).
 2. На странице нажмите **«Add to Grok Bot»**. Откроется ваше приложение с описанием бота.
 3. Посмотрите, что в нём, и нажмите **«Add Bot»**. Появится ваша копия бота, пустая: о вас она ничего не знает.
 4. Повторите для остальных четверых.

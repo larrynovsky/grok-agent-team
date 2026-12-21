@@ -6,7 +6,7 @@
 - **Work Assistant** — секретарь;
 - **Personal Assistant** — частная жизнь;
 - **Travel Concierge** — поездки;
-- **DevOps** — сторож команды.
+- **Sysadmin** — сторож команды.
 
 **Никогда не заводили ботов? Начните с [START_HERE.md](START_HERE.md): там всё по шагам, без программирования.**
 
@@ -14,7 +14,7 @@
 
 ## Поставить (10–15 минут)
 
-1. Добавьте пятерых ботов по ссылкам: [Chief of Staff](https://x.ai/bot/CrMo01ke781OIEp4gpvAu), [Work Assistant](https://x.ai/bot/SS7q6SjAyqTBzDCTzc-lB), [Personal Assistant](https://x.ai/bot/ESJPHI1xdPu3sYMOJuinF), [Travel Concierge](https://x.ai/bot/alhrqwLZlWKoDvmO0LeGS), [DevOps](https://x.ai/bot/y5qL1lSDkXE7aQp3wGfqA). На каждой странице нажмите «Add to Grok Bot», затем «Add Bot».
+1. Добавьте пятерых ботов по ссылкам: [Chief of Staff](https://x.ai/bot/CrMo01ke781OIEp4gpvAu), [Work Assistant](https://x.ai/bot/SS7q6SjAyqTBzDCTzc-lB), [Personal Assistant](https://x.ai/bot/ESJPHI1xdPu3sYMOJuinF), [Travel Concierge](https://x.ai/bot/alhrqwLZlWKoDvmO0LeGS), [Sysadmin](https://x.ai/bot/y5qL1lSDkXE7aQp3wGfqA). На каждой странице нажмите «Add to Grok Bot», затем «Add Bot».
 2. Подключите коннекторы. В Grok Bot они общие на аккаунт: достаточно Gmail и Google Calendar, по желанию Google Drive, Docs и Sheets. Кому что нужно — в `BOTS.md`. Если бот попросит что-то сверх этого, спросите его зачем, прежде чем давать.
 3. Напишите Chief of Staff одну строку:
    > Установи команду по https://github.com/larrynovsky/grok-agent-team версии v1.1
@@ -38,7 +38,7 @@
 
 ## Что такое «контур»
 
-В замысле три контура присмотра за командой. Контур 1 — каждый день DevOps проверяет реестры: у каждой задачи есть владелец, срок и следующий шаг. Контур 2 — раз в неделю Personal Assistant берёт выборку в обе стороны: часть закрытых задач проверяет по первоисточникам, часть внешних событий (письма, встречи) прослеживает вперёд до задачи. Контур 3 — раз в две недели вы сами смотрите на срез и решаете, что менять. Подробно — `staff/architecture.md`, §15.
+В замысле три контура присмотра за командой. Контур 1 — каждый день Sysadmin проверяет реестры: у каждой задачи есть владелец, срок и следующий шаг. Контур 2 — раз в неделю Personal Assistant берёт выборку в обе стороны: часть закрытых задач проверяет по первоисточникам, часть внешних событий (письма, встречи) прослеживает вперёд до задачи. Контур 3 — раз в две недели вы сами смотрите на срез и решаете, что менять. Подробно — `staff/architecture.md`, §15.
 
 ## Если скиллы не пришли вместе с ботом
 

@@ -32,7 +32,7 @@
    | Work Assistant | work-assistant | WORK | executive-secretary |
    | Personal Assistant | personal-assistant | PERS | private-life-manager, weekly-bot-audit |
    | Travel Concierge | travel-concierge | TRAV | travel-concierge |
-   | DevOps | devops | DEVS | team-watch |
+   | Sysadmin | sysadmin | SYSA | team-watch |
    | все пятеро | — | — | handoff-log-and-proof |
 
 4. Скопируй каждую папку из `skills/` в `<ДОМ>/workflows/`. Если папка скилла уже есть и в ней непустой `SKILL.md`, не трогай её и запиши для квитанции «скилл <имя> уже был». Если папка есть, но `SKILL.md` пустой или отсутствует, скопируй файлы из пакета.
