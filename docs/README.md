@@ -10,6 +10,7 @@
 - [Добавить или убрать агента](how-to/change_team.md)
 - [Изменить правило, остановить рутину, вернуть как было](how-to/change_rules.md)
 - [Разобрать тревогу](how-to/handle_alert.md)
+- [Научить агентов следить за мессенджерами](how-to/connect_messengers.md)
 - [Ограничить деньги и почту](how-to/limit_access.md)
 - [Проверить, есть ли от команды польза](how-to/check_usefulness.md)
 

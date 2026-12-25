@@ -68,4 +68,6 @@
 | Google Calendar | Work Assistant, Travel Concierge, Personal Assistant, Chief of Staff |
 | Google Drive, Docs, Sheets | всем, по желанию: документы и таблицы |
 
+Мессенджеров в этой таблице нет: пакет их не читает. [Как научить](docs/how-to/connect_messengers.md).
+
 Остальное (запись звонков, доставка, соцсети, GitHub) подключайте, когда понадобится. Каждый лишний коннектор — ещё одна дверь, через которую бот действует от вашего имени.
