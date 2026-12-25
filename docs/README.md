@@ -19,4 +19,5 @@
 
 **Понять.**
 - [Полный замысел команды](../staff/architecture.md)
+- [Как устроено чтение мессенджеров у автора](explanation/how_messengers_are_read.md)
 - [Почему правила держит код, а не просьба](explanation/why_code_enforces.md)
