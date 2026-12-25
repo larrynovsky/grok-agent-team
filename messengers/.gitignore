@@ -1,0 +1,6 @@
+secrets/
+out/
+log/
+.venv/
+bridge/data/
+__pycache__/
